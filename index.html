@@ -152,6 +152,18 @@
   #marketing .dot{background:var(--accent);}
 
 
+  /* Spotlight sites */
+  .site-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  @media (max-width:820px){ .site-grid{grid-template-columns:1fr;} }
+  .site-card{
+    display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:28px;text-decoration:none;transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .site-card:hover,.site-card:focus-visible{border-color:var(--brand);box-shadow:0 18px 36px -24px rgba(16,20,24,.35);}
+  .site-card h3{font-size:21px;}
+  .site-card p{margin:10px 0 20px;color:var(--ink-soft);font-size:15.5px;}
+  .site-card .go{margin-top:auto;font-weight:700;font-size:15px;color:var(--brand);}
+
   /* Form */
   .form-shell{
     background:#fff;border:1px solid var(--line);border-radius:20px;
@@ -202,7 +214,7 @@
 
   /* Footer */
   footer{background:var(--paper-tint);border-top:1px solid var(--line);padding:56px 0 28px;}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr 1fr;gap:36px;}
   @media (max-width:760px){ .foot-grid{grid-template-columns:1fr 1fr;} }
   .foot-grid h5{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);margin-bottom:14px;}
   .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14.5px;}
@@ -322,6 +334,28 @@
       <div class="service-card"><span class="dot"></span><div><h4>SEO &amp; Google Ads</h4><p>Show up when local customers search, instead of hoping they find you by accident.</p></div></div>
       <div class="service-card"><span class="dot"></span><div><h4>Print, Direct Mail &amp; Outdoor</h4><p>Get your name in front of thousands of local homeowners without wondering if anyone saw it.</p></div></div>
       <div class="service-card"><span class="dot"></span><div><h4>Branding, Video &amp; Creative Production</h4><p>Photo, video, and branding that builds trust before a first-time visitor even calls.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="spotlight">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">OUR LOCAL SITES</span>
+      <h2>We run the Spotlight sites, too</h2>
+      <p>Two free local guides where neighbors find events, deals and the businesses around them.</p>
+    </div>
+    <div class="site-grid">
+      <a class="site-card" href="https://coachellavalleyspotlight.com/">
+        <h3>Coachella Valley Spotlight</h3>
+        <p>Events, deals, local news and trusted businesses, from Palm Springs to Coachella.</p>
+        <span class="go">Visit Coachella Valley Spotlight &rarr;</span>
+      </a>
+      <a class="site-card" href="https://passareaspotlight.com/">
+        <h3>Pass Area Spotlight</h3>
+        <p>Events, deals and trusted local businesses in Beaumont, Banning, Cherry Valley and Calimesa.</p>
+        <span class="go">Visit Pass Area Spotlight &rarr;</span>
+      </a>
     </div>
   </div>
 </section>
@@ -481,6 +515,13 @@
           <li><a href="#marketing">Web Design</a></li>
           <li><a href="#marketing">Social &amp; SEO</a></li>
           <li><a href="#marketing">Print &amp; Outdoor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Our Local Sites</h5>
+        <ul>
+          <li><a href="https://coachellavalleyspotlight.com/">Coachella Valley Spotlight</a></li>
+          <li><a href="https://passareaspotlight.com/">Pass Area Spotlight</a></li>
         </ul>
       </div>
       <div>
